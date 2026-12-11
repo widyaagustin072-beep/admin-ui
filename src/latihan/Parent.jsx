@@ -15,7 +15,6 @@ function Parent() {
       >
         Tambah
       </button>
-
       <Child />
     </div>
   );
